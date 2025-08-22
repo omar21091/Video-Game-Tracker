@@ -1,0 +1,202 @@
+body {
+    margin: 0px;
+    background-color: rgb(50, 113, 215);
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .nav-links {
+    list-style-type: none;
+    background-color: brown;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    display: flex; 
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-right: 15px; 
+}
+
+.search-bar {
+    display: flex; 
+    margin-left: auto; 
+}
+
+.search-input {
+    border-radius: 4px 0 0 4px; 
+    transition: border-color 0.2s; /* Smooth transition on focus */
+}
+
+.search-button {
+    border-radius: 0 4px 4px 0; /* Rounded corners on the right */
+    transition: background-color 0.2s; /* Smooth transition on hover */
+}
+.logo {
+  height: 40px; /* Adjust height as needed */
+  margin-right: 10px; /* Space between logo and home link */
+  vertical-align: middle; /* Align the logo with text */
+}
+  button {
+    text-transform: uppercase;
+  }
+
+  .nav-links a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+  }
+  
+  .navbar a:hover{
+    background-color: hsl(0, 0%, 10%);
+  }
+ 
+  .content{
+    margin: 20px;
+  }
+
+   /* Table styling */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table th, .table td {
+    border: 1px solid #e5e4e9;
+    padding: 12px;
+    font-size: 20px;
+}
+
+.table th {
+  background-color: rgb(50, 113, 215);
+    font-weight: bold;
+    text-align: left;
+}
+
+.table td {
+    background-color: #fafafa;
+}
+
+
+/* Pagination styling */
+.pagination {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+
+
+
+
+/* General Table Styling */
+.form-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.form-table td {
+  padding: 12px;
+  vertical-align: top;
+  border: 1px solid #ddd; /* Light border for each cell */
+}
+
+.form-table label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-table input, .form-table textarea {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box; /* Ensures padding is inside the element */
+}
+
+.form-table input:focus, .form-table textarea:focus {
+  outline: none;
+  border-color: #007bff; /* Blue border when focused */
+}
+
+button {
+  padding: 10px 20px;
+  background-color:  brown;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+/* Center the game details */
+.game-details {
+  text-align: center;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.game-details h1 {
+  font-size: 36px;
+  color:  rgb(50, 113, 215);; /* Green color for the title */
+  margin-bottom: 20px;
+}
+
+.game-details p {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.game-details strong {
+  font-weight: bold;
+}
+
+.actions {
+  margin-top: 20px;
+}
+
+.edit-btn, .delete-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: none;
+  margin: 5px;
+}
+
+.edit-btn {
+  background-color: #4CAF50; /* Green background for the Edit button */
+  color: white;
+}
+
+.delete-btn {
+  background-color: #F44336; /* Red background for the Delete button */
+  color: white;
+}
+
+.edit-btn:hover, .delete-btn:hover {
+  opacity: 0.8; /* Hover effect */
+}
+
+.delete-form {
+  display: inline-block;
+}
+
+.button2{
+  float: right;
+}
